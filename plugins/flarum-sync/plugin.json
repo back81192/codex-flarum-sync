@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "flarum-sync",
+  "version": "0.1.0",
+  "description": "Send completed Codex turns from selected projects to a Flarum discussion.",
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "Flarum Sync",
+        "shortDescription": "Sync completed Codex replies to Flarum",
+        "longDescription": "Uses a trusted Stop hook to send replies from explicitly configured projects to your forum."
+      }
+    }
+  }
+}

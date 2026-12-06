@@ -1,0 +1,12 @@
+{
+  "name": "flarum-sync-local",
+  "interface": { "displayName": "Flarum Sync" },
+  "plugins": [
+    {
+      "name": "flarum-sync",
+      "source": { "source": "local", "path": "./plugins/flarum-sync" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/sync.mjs\"",
+            "commandWindows": "node \"%PLUGIN_ROOT%\\hooks\\sync.mjs\"",
+            "timeout": 20,
+            "statusMessage": "Syncing completed turn to Flarum"
+          }
+        ]
+      }
+    ]
+  }
+}

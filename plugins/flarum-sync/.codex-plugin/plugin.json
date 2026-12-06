@@ -1,0 +1,7 @@
+{
+  "name": "flarum-sync",
+  "version": "0.1.0",
+  "description": "Send completed Codex turns from selected projects to a Flarum discussion.",
+  "hooks": "./hooks/hooks.json",
+  "interface": { "displayName": "Flarum Sync" }
+}

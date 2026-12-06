@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "forumUrl": "https://forum.example.org",
+  "tagIds": ["12"],
+  "projects": ["C:/path/to/an/approved/project"],
+  "includeUserPrompt": false,
+  "flarumUserId": null
+}
